@@ -1,8 +1,8 @@
 header {
-    background: linear-gradient(90deg, #1e1e1e, #e51d36);
+    background: linear-gradient(90deg, var(--color-surface), #2a2110);
     background-size: 200% 200%;
     animation: gradientAnimation 30s infinite;    
-    color: #ecf0f1;
+    color: var(--color-text-primary);
     padding: 15px 20px;
     display: flex;
     height: 65px;

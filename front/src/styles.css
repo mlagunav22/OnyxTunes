@@ -4,18 +4,18 @@
 html, body {
     min-height: 100vh; 
     margin: 0;
-    font-family: Roboto, "Helvetica Neue", sans-serif;
+    font-family: var(--font-body);
 }
 
 .custom-modal .p-dialog-header {
-    background-color: #1e1e1e;
+    background-color: var(--color-surface-light);
     color: white;
     padding: 3px;
 }
 
 .custom-modal .p-dialog-header-icon {
     color: white;
-    background-color: #ff0000;
+    background-color: var(--color-error);
     border-style: none;
     width: 40px;
     height: auto;
@@ -27,46 +27,62 @@ html, body {
     font-weight: 500 ;
 }
 
+/* ───────── Identidad OnyxTunes: ónice + oro ───────── */
 :root {
-    /* Colores principales */
-    --color-background: #121212;
-    --color-surface: #181818;
-    --color-surface-light: #282828;
-    --color-primary: #e51d36;
-    --color-primary-hover: #f02e46;
-    --color-text-primary: #ffffff;
-    --color-text-secondary: #b3b3b3;
-    --color-text-disabled: #727272;
-    --color-sidebar: #000000;
-  
-    /* Colores de acento */
+    /* Superficies */
+    --color-background: #0a0a0e;
+    --color-surface: #13131a;
+    --color-surface-light: #1d1d27;
+    --color-surface-hover: #262633;
+    --color-sidebar: #0a0a0e;
+    --color-border: rgba(255, 255, 255, 0.08);
+
+    /* Marca */
+    --color-primary: #f2b134;
+    --color-primary-hover: #ffc656;
+    --color-primary-contrast: #1a1204;
+    --color-accent: #f2b134;
+    --gradient-brand: linear-gradient(135deg, #ffe08a 0%, #f2b134 55%, #c9801a 100%);
+
+    /* Texto */
+    --color-text-primary: #f5f5f7;
+    --color-text-secondary: #a6a6b4;
+    --color-text-disabled: #6b6b7a;
+
+    /* Estados */
     --color-neutro: #555;
-    --color-success: #1db954;
-    --color-error: #e51d36;
+    --color-success: #3ecf8e;
+    --color-error: #ff5d6c;
     --color-warning: #f59b23;
 
-    /* Colores de botones */
-    --color-btn-red: #B22222;
-    --hover-btn-red: #660000;
-    --color-btn-gray: #E0E0E0;
-    --hover-btn-gray: #FFFFFF;
-    --color-btn-green: #008000;
-    --hover-btn-green: #32CD32; /* o #66CDAA */
-    --color-btn-orange: #FF8C00;
-    --hover-btn-orange: #FFB347;
-    --color-btn-blue: #0073e6;
-    --hover-btn-blue: #005bb5;
+    /* Botones (se mantienen los nombres para no tocar el resto de componentes) */
+    --color-btn-red: #d94452;
+    --hover-btn-red: #a92c38;
+    --color-btn-gray: #2a2a38;
+    --hover-btn-gray: #353546;
+    --color-btn-green: #f2b134;
+    --hover-btn-green: #ffc656;
+    --color-btn-orange: #f2b134;
+    --hover-btn-orange: #ffc656;
+    --color-btn-blue: #5b8def;
+    --hover-btn-blue: #3f72d8;
 
-
-    --shadow-elevation-low: 0 2px 4px rgba(0, 0, 0, 0.3);
-    --shadow-elevation-medium: 0 4px 8px rgba(0, 0, 0, 0.4);
-    --shadow-elevation-high: 0 8px 16px rgba(0, 0, 0, 0.5);
-  }
+    /* Forma y sombras */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --shadow-elevation-low: 0 2px 6px rgba(0, 0, 0, 0.35);
+    --shadow-elevation-medium: 0 6px 16px rgba(0, 0, 0, 0.45);
+    --shadow-elevation-high: 0 14px 34px rgba(0, 0, 0, 0.55);
+    --font-display: "Sora", "Inter", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
   
   body {
     background-color: var(--color-background);
     color: var(--color-text-primary);
-    font-family: "Montserrat", "Roboto", sans-serif;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
     margin: 0;
     padding: 0;
   }
@@ -106,4 +122,28 @@ html, body {
   .bg-accent {
     background-color: var(--color-accent);
   }
-  
+
+/* ───────── Base global ───────── */
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+a { color: var(--color-primary); }
+a:hover { color: var(--color-primary-hover); }
+
+:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+::selection { background: rgba(242, 177, 52, 0.35); }
+
+input[type="range"] { accent-color: var(--color-primary); }
+
+input, select, textarea {
+    font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Barras de desplazamiento acordes al tema oscuro */
+:root { scrollbar-color: #3a3a4c transparent; }

@@ -7,7 +7,7 @@
 app-sidebar {
   width: 450px;
   background-color: var(--color-sidebar);
-  color: #ecf0f1;
+  color: var(--color-text-primary);
   padding: 20px;
   box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
   display: flex;
@@ -23,8 +23,8 @@ main {
   flex: 1;
   padding: 20px;
   overflow-y: auto;
-  background-color: #f4f4f9;
-  color: #34495e;
+  background-color: var(--color-surface-light);
+  color: var(--color-text-primary);
 }
 
 .artist-info {
