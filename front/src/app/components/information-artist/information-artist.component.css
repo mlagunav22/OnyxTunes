@@ -7,7 +7,7 @@
 app-sidebar {
     width: 450px; 
     background-color: var(--color-sidebar);
-    color: #ecf0f1; 
+    color: var(--color-text-primary); 
     padding: 20px;
     box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
     display: flex;
@@ -29,7 +29,7 @@ main {
     max-width: 800px;
     margin: 20px auto;
     padding: 20px;
-    background-color: #1e1e1e;
+    background-color: var(--color-surface-light);
     color: white;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);

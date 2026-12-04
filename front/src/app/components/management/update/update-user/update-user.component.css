@@ -61,7 +61,7 @@ select:focus {
 }
 
 .error {
-    color: #f44336;
+    color: var(--color-error);
     font-size: 13px;
     padding: 10px;
     background-color: rgba(244, 67, 54, 0.1);

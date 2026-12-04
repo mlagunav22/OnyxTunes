@@ -1,20 +1,20 @@
 
 <div class="sidebar">
-    <img src="assets/images/onyxtunes.jpg" alt="OnyxTunes Logo" class="logo" />
+    <img src="assets/images/logo-onyxtunes.svg" alt="OnyxTunes Logo" class="logo" />
 
     <!-- <div class="menu">
-        <button (click)="navigateToHome()">Inicio</button>
+        <button (click)="navigateToHome()"><i class="pi pi-home"></i> Inicio</button>
         <button (click)="navigateToSearch()">Buscar</button>
         <button (click)="navigateToLibrary()">Biblioteca</button>
         <button (click)="navigateToManagement()">Gestión</button>
     </div> -->
     <div class="inicio-busqueda">
-        <button (click)="navigateToHome()">Inicio</button>
-        <button (click)="navigateToSearch()">Buscar</button>    
+        <button (click)="navigateToHome()"><i class="pi pi-home"></i> Inicio</button>
+        <button (click)="navigateToSearch()"><i class="pi pi-search"></i> Buscar</button>
     </div>
     <div class="biblioteca">
         <div class="header-biblioteca">
-            <h2>Tu Biblioteca:</h2>
+            <h2>Tu biblioteca</h2>
             <button (click)="addPlaylist()" class="add-button">Añadir</button>
         </div>
         <ul>
@@ -29,7 +29,7 @@
 
         @if (favoritePlaylists.length > 0) {
             <div class="header-biblioteca">
-                <h3>Playlists Guardadas:</h3>
+                <h3>Playlists guardadas</h3>
             </div>
             <ul>
                 @for (favoritePlaylist of favoritePlaylists; track favoritePlaylist) {
