@@ -58,7 +58,7 @@ module.exports = {
       },
       {
         nombre: 'Onyxtunes',
-        email: 'onyxtunes@gmail.com',
+        email: 'onyxtunes@onyxtunes.com',
         password: await bcrypt.hash('1234', 10),
         nickname: 'User Default',
         fecha_nacimiento: null,

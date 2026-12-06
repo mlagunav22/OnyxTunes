@@ -46,7 +46,7 @@
 						"header": [
 							{
 								"key": "x-token",
-								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjMsImlhdCI6MTczMzMwNTU1NiwiZXhwIjoxNzMzMzI3MTU2fQ.T7iiOjsagRanE3N7zbo0tyJqRRNIbVybwu3V1KsYOCA",
+								"value": "<token>",
 								"type": "text"
 							}
 						],
@@ -61,7 +61,7 @@
 						"header": [
 							{
 								"key": "x-token",
-								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjEsImlhdCI6MTczMTU4NTMwNywiZXhwIjoxNzMxNjA2OTA3fQ.wa89RHBIL_6mqV1TbZBjGVaFAJB0X0SabBEwZfrJvcg",
+								"value": "<token>",
 								"type": "text"
 							}
 						],
@@ -653,7 +653,7 @@
 						"header": [
 							{
 								"key": "x-token",
-								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjEsImlhdCI6MTczMzIwODYxOSwiZXhwIjoxNzMzMjMwMjE5fQ.-1KUtWEyttq96k532cFjnpwOiypP8768COAKqGqnU1g",
+								"value": "<token>",
 								"type": "text"
 							}
 						],
@@ -671,7 +671,7 @@
 						"header": [
 							{
 								"key": "x-token",
-								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjEsImlhdCI6MTczMzIxODg3MSwiZXhwIjoxNzMzMjQwNDcxfQ.AuIgC6yXJxfR0ozrFSeJePNhKxKV35IlqaVpFkwgahk",
+								"value": "<token>",
 								"type": "text"
 							}
 						],
@@ -695,7 +695,7 @@
 						"header": [
 							{
 								"key": "x-token",
-								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjEsImlhdCI6MTczMzI0NDU1NywiZXhwIjoxNzMzMjY2MTU3fQ.CbZHNi5ECGYPtTOJmimywTPCW3-d8TshMtxdfgGePVg",
+								"value": "<token>",
 								"type": "text"
 							}
 						],
@@ -854,7 +854,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n  \"nombre\": \"Marina\",\r\n  \"email\": \"marinalaguna4@gmail.com\",\r\n  \"password\": \"1234\",\r\n  \"fecha_nacimiento\": \"2004-06-22\",  \r\n  \"direccion\": \"direccion1\",\r\n  \"telefono\": 652359399,\r\n  \"genero\": \"Femenino\",\r\n  \"rol\": 1\r\n}\r\n",
+					"raw": "{\r\n  \"nombre\": \"Usuario\",\r\n  \"email\": \"usuario@onyxtunes.com\",\r\n  \"password\": \"1234\",\r\n  \"fecha_nacimiento\": \"2004-06-22\",  \r\n  \"direccion\": \"direccion1\",\r\n  \"telefono\": 652359399,\r\n  \"genero\": \"Femenino\",\r\n  \"rol\": 1\r\n}\r\n",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -897,7 +897,7 @@
 						}
 					}
 				},
-				"url": "localhost:9292/api/mail/reset/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOnsiaWQiOjN9LCJyb2xlcyI6WyJyZXNldFBhc3N3b3JkIl0sImlhdCI6MTcxMzE2NzQ5MiwiZXhwIjoxNzEzMTg5MDkyfQ.5MSHMaOIBKtzVYGUNbifRECEmiD-rc_d9yw81IvpKFI"
+				"url": "localhost:9292/api/mail/reset/<token>"
 			},
 			"response": []
 		},

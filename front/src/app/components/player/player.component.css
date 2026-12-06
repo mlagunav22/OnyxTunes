@@ -1,58 +1,96 @@
 .player-container {
     display: flex;
     flex-direction: column;
-    justify-content: center; 
-    align-items: center; 
-    background-color: #2c3e50;
-    color: white; 
-    padding: 10px; 
-    position: fixed; 
-    bottom: 0; 
-    left: 0; 
-    right: 0; 
-    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.3);
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background: rgba(19, 19, 26, 0.92);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    color: var(--color-text-primary);
+    padding: 10px 24px 12px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-top: 1px solid var(--color-border);
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.45);
+    z-index: 900;
+}
+
+.song-title {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 600;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-height: 1.2em;
 }
 
 .progress-container {
     display: flex;
-    align-items: center; 
-    width: 100%; 
-    margin-bottom: 10px; 
+    align-items: center;
+    width: 100%;
+    max-width: 720px;
 }
 
 .duration {
-    font-size: 12px; 
-    margin: 0 5px; 
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-text-secondary);
+    min-width: 36px;
 }
 
-.left {
-    margin-right: auto; 
-}
-
-.right {
-    margin-left: auto; 
-}
+.left { text-align: right; }
+.right { text-align: left; }
 
 .progress-bar {
     flex-grow: 1;
-    margin: 0 10px; 
+    margin: 0 10px;
+    height: 4px;
+    cursor: pointer;
 }
 
 .buttons-container {
-    display: flex; 
-    justify-content: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
 }
 
 button {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
     background: none;
     border: none;
-    color: white;
-    font-size: 24px; 
-    margin: 0 15px; 
+    border-radius: 50%;
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+    margin: 0;
     cursor: pointer;
-    transition: transform 0.2s; 
+    transition: color 0.2s, background-color 0.2s, transform 0.15s;
 }
 
 button:hover {
-    transform: scale(1.1); 
+    color: var(--color-text-primary);
+    background-color: var(--color-surface-hover);
+}
+
+/* el botón de reproducir/pausar es el protagonista */
+button:nth-child(2) {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+    background: var(--gradient-brand);
+    color: var(--color-primary-contrast);
+}
+
+button:nth-child(2):hover {
+    color: var(--color-primary-contrast);
+    background: var(--gradient-brand);
+    transform: scale(1.06);
 }

@@ -1,3 +1,17 @@
 .qodo
 .vscode
 .idea
+node_modules/
+.env
+.angular/
+dist/
+
+# Audio subido durante las pruebas: no se versiona (tiene derechos de autor y pesa mucho).
+# Las canciones se suben desde la propia aplicación.
+*.mp3
+*.wav
+*.flac
+back/uploads/
+back/public/uploads/
+front/src/assets/uploads/
+front/public/canciones/

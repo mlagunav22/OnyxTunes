@@ -82,7 +82,7 @@ button {
 }
 
 button.cancel {
-    background-color: #f44336;
+    background-color: var(--color-error);
 }
 
 button.cancel:hover {

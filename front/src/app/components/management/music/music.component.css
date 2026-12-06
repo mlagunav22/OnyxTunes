@@ -1,8 +1,8 @@
 header {
-    background: linear-gradient(90deg, #1e1e1e, #e51d36);
+    background: linear-gradient(90deg, var(--color-surface), #2a2110);
     background-size: 200% 200%;
     animation: gradientAnimation 30s infinite;    
-    color: #ecf0f1;
+    color: var(--color-text-primary);
     padding: 15px 20px;
     display: flex;
     height: 65px;
@@ -173,13 +173,13 @@ button {
 select {
     padding: 0.5rem;
     border-radius: 4px;
-    background-color: #1e1e1e;
+    background-color: var(--color-surface-light);
     color: white;
     border: 1px solid #333;
 }
 
 select option {
-    background-color: #1e1e1e;
+    background-color: var(--color-surface-light);
     color: white;
 }
 
@@ -204,13 +204,14 @@ select option {
 }
 
 .btn-selector {
-    background: linear-gradient(45deg, #e51d36, #1e1e1e);
-    color: white;
+    background: var(--gradient-brand);
+    color: var(--color-primary-contrast);
     transition: background 0.3s ease, transform 0.2s ease;
 }
 
 .btn-selector:hover {
-    background: linear-gradient(45deg, #1e1e1e, #e51d36);
+    background: linear-gradient(135deg, #ffc656, #f2b134);
+    color: var(--color-primary-contrast);
     transform: scale(1.05);
 }
 
@@ -225,11 +226,11 @@ select option {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: #e51d36;
+    color: var(--color-primary);
     font-size: 16px;
     transition: color 0.2s;
     border-radius: 50%;
-    border: 2px solid #e51d36;
+    border: 2px solid var(--color-primary);
 }
 
 .play-button:hover {
