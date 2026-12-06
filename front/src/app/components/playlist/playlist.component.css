@@ -88,14 +88,14 @@ button:hover {
 h1 {
     font-size: 24px;
     font-weight: bold;
-    color: #972f2f;
+    color: var(--color-text-primary);
     text-align: center;
 }
 
 h2 {
     font-size: 20px;
     font-weight: 600;
-    color: #6d2828;
+    color: var(--color-text-primary);
     margin-top: 20px;
 }
 
